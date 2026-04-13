@@ -1,0 +1,20 @@
+Using "Anaconda Prompt"...
+
+## TO OPEN A JUPYTER NOTEBOOK
+> jupyter notebook
+Note: make sure to change to desired directory first
+
+## TO INSTALL VARIABLE INSPECTION IN JUPYTER NOTEBOOK (RECOMMENDED)
+> conda install -c conda-forge jupyter_contrib_nbextensions
+> jupyter nbextension enable varInspector/main
+Note: there should be a new icon on the toolbar (right-most) that you click to activate
+
+## TO INSTALL A PACKAGE
+> conda install [package name]
+
+## TO REMOVE A PACKAGE
+> conda remove [package name]
+
+## TO LAUNCH SPYDER
+> spyder
+Note: you can use the executable by searching "spyder" in the start menu as well.

@@ -1,0 +1,37 @@
+Git Quick Reference
+
+*You can open a git bash using a right-click in the folder
+Note: this is a normal bash terminal -- meaning that you can use linux programs and syntax (i.e. grep, ls, rm, cp)
+
+*For most commands, you need to be in the git repository (the top level of the repository folder structure)
+
+## CLONE AN EXISTING DIRECTORY FROM A REMOTE SOURCE (i.e Gitlab or Github)
+git clone [url]
+Note1: Usually gitlab and github have the command for you to copy quickly
+Note2: To use our gitlab, you will need to generate and link an SSH key to your account
+Note3: Doing it this way will automatically remember the link to the gitlab/github source (it's name 'origin')
+
+## PULL DOWN AN UPDATE
+git pull [remote source]
+
+## PUSH UP AND UPDATE
+git push [remote source]
+
+## INITIALIZE A NEW REPOSITORY
+git init
+
+## CHECK STATUS OF FILES
+git status
+
+## ADD A FILE TO TRACK
+git add [file name]
+
+## REMOVE A FILE TO TRACK
+git rm [file name]
+
+## COMMIT CHANGES (save)
+git commit -m [message here in quotes]
+
+## CREATE A NEW BRANCH (and checkout)
+git checkout -b [branch name]
+
